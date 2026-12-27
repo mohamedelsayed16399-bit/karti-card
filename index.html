@@ -219,7 +219,7 @@ $("img").onclick=function(){var c=document.createElement("canvas");c.width=1080;
  var L=(D.sv||"").split("\n").filter(function(z){return z.trim()}).slice(0,3);L.forEach(function(s){x.fillStyle="#fff";x.font="38px Tahoma,Arial";x.fillText(s.trim(),540,y+20);y+=60});
  if(D.hrs){x.font="36px Tahoma,Arial";x.fillStyle="#fff";x.fillText("🕒 "+D.hrs,540,Math.min(y+50,1170))}if(D.addr){x.font="34px Tahoma,Arial";x.fillStyle="#fff";x.fillText("📌 "+D.addr,540,Math.min(y+110,1230))}
  x.font="30px Tahoma,Arial";x.globalAlpha=.85;x.fillStyle="#fff";x.fillText("اعمل كارتك مجاناً: mohamedelsayed16399-bit.github.io/karti-card",540,1300);
- c.toBlob(function(b){var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="karti.png";a.click()})};
+ c.toBlob(function(b){var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="karti.jpg";a.click()},"image/jpeg",0.88)};
 $("dk").onchange=function(){D.dk=this.checked?1:0;upd()};
 F.forEach(function(f){$(f).addEventListener("input",function(){D[f]=$(f).value;upd()})});
 function init(){
