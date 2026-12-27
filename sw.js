@@ -1,5 +1,5 @@
 // service worker — التحديثات توصل للمستخدم على طول، والأوفلاين لسه شغال
-const CACHE = 'karti-card-v11';
+const CACHE = 'karti-card-v11-c7ff38bb';
 const PREFIX = 'karti-card-';
 const CORE = ['./', './index.html'];
 function isOwnCache(k) { return k.startsWith(PREFIX) && k !== CACHE; }
